@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-model3d",
+  "kind": "model3d",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-model3d/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-model3d/",
+  "status": "bundle-only"
+}
